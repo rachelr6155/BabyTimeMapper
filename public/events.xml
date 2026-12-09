@@ -104,5 +104,17 @@
     <lon>2.3499</lon>
     <media>https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/David_-_Napoleon_at_the_Saint-Bernard_Pass%2C_20_May_1800.jpg/480px-David_-_Napoleon_at_the_Saint-Bernard_Pass%2C_20_May_1800.jpg</media>
   </event>
+  <event>
+    <title>Argentine Declaration of Independence</title>
+    <date type="start">
+      <year>1816</year>
+      <month>07</month>
+      <day>09</day>
+      <era>AD</era>
+    </date>
+    <description>Argentina declared its independence from Spain in San Miguel de Tucuman.</description>
+    <lat>-26.8304</lat>
+    <lon>-65.2038</lon>
+  </event>
  </track>
 </events>
