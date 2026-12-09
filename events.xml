@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--This is an example xml filled with random events, feel free to copy and paste your own events over these ones from the template!-->
+<?xml-model href="events.rnc" type="application/relax-ng-compact-syntax"?>
+<events>
+  <track type="1" name="early">
+    <event>
+      <title>Spanish Colonial Rule in Buenos Aires</title>
+      <date type="start">
+        <year>1580</year>
+        <era>AD</era>
+      </date>
+      <date type="end">
+        <year>1810</year>
+        <era>AD</era>
+      </date>
+      <description>Juan de Garay established a permanent Spanish settlement in Buenos Aires.</description>
+      <lat>-34.6083</lat>
+      <lon>-58.3712</lon>
+      <media>https://en.wikipedia.org/wiki/History_of_Buenos_Aires</media>
+    </event>
+  </track>
+  
+  <track type="2" name="mid">
+    <event>
+      <title>May Revolution</title>
+      <date type="start">
+        <year>1810</year>
+        <month>05</month>
+        <day>25</day>
+        <era>AD</era>
+      </date>
+      <!--    <date type="end">
+    </date>-->
+      <description>The May Revolution established a local government in Buenos Aires.</description>
+      <lat>-34.6084</lat>
+      <lon>-58.3732</lon>
+      <media>https://en.wikipedia.org/wiki/May_Revolution</media>
+    </event>
+    
+    <event>
+      <title>Argentine Declaration of Independence</title>
+      <date type="start">
+        <year>1816</year>
+        <month>07</month>
+        <day>09</day>
+        <era>AD</era>
+      </date>
+      <description>Argentina declared its independence from Spain in San Miguel de Tucuman.</description>
+      <lat>-26.8304</lat>
+      <lon>-65.2038</lon>
+      <media>https://en.wikipedia.org/wiki/Argentine_Declaration_of_Independence</media>
+    </event>
+  </track>
+  
+  <track type="3" name="late">
+    <event>
+      <title>Argentine Constitution</title>
+      <date type="start">
+        <year>1853</year>
+        <month>05</month>
+        <day>01</day>
+        <era>AD</era>
+      </date>
+      <!--    <date type="end">
+    </date>-->
+      <description>The Argentine Constitution was adopted in Santa Fe and established the foundation of the federal government.</description>
+      <lat>-31.6333</lat>
+      <lon>-60.7000</lon>
+      <media>https://en.wikipedia.org/wiki/Argentine_Constitution_of_1853</media>
+    </event>
+    <event>
+      <title>Argentina Wins Its First World Cup</title>
+      <date type="start">
+        <year>1978</year>
+        <month>06</month>
+        <day>01</day>
+        <era>AD</era>
+      </date>
+      <date type="end">
+        <year>1978</year>
+        <month>06</month>
+        <day>25</day>
+        <era>AD</era>
+      </date>
+      <description>Argentina hosted the 1978 World Cup and defeated the Netherlands to win its first World Cup.</description>
+      <lat>-34.5453</lat>
+      <lon>-58.4497</lon>
+      <media>https://en.wikipedia.org/wiki/1978_FIFA_World_Cup</media>
+    </event>
+  </track>
+</events>
